@@ -1,0 +1,19 @@
+{
+  "name": "book-haven",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Book Haven – MERN bookstore (MongoDB, Express, React, Node) with eSewa, Khalti, ConnectIPS and bank-transfer payments",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "seed": "npm run seed --prefix backend",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev": "concurrently -n api,web -c yellow,cyan \"npm:dev:backend\" \"npm:dev:frontend\"",
+    "build": "npm run build --prefix frontend",
+    "start": "npm start --prefix backend",
+    "test": "npm test --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

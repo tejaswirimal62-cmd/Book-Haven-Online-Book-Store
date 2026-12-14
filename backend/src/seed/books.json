@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "cover": "https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg",
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "description": "Set amid the glamour of the Jazz Age, this novel follows Nick Carraway as he becomes drawn into the world of the mysterious Jay Gatsby and Gatsby's pursuit of a lost love.",
+    "moral": "Wealth and status cannot bring back the past; chasing an idealized dream can keep us from seeing reality.",
+    "genre": "Classic",
+    "price": 425,
+    "rating": 3.5
+  },
+  {
+    "id": 2,
+    "cover": "https://covers.openlibrary.org/b/isbn/9780061120084-L.jpg",
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "description": "Seen through young Scout Finch's eyes, this story follows her family and neighbors as her father, Atticus, defends a Black man accused of a crime in their Alabama town.",
+    "moral": "Try to understand life from another person's perspective, and stand up for fairness even when it is difficult.",
+    "genre": "Classic",
+    "price": 1490,
+    "rating": 4.8
+  },
+  {
+    "id": 3,
+    "cover": "https://covers.openlibrary.org/b/isbn/9780062315007-L.jpg",
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "description": "A young shepherd travels from Spain toward Egypt in search of a hidden treasure, meeting people who teach him to listen to his heart and follow his dreams.",
+    "moral": "Pursue meaningful dreams with courage, and value the wisdom gained from the journey as much as the destination.",
+    "genre": "Fiction",
+    "price": 510,
+    "rating": 4.7
+  },
+  {
+    "id": 4,
+    "cover": "https://covers.openlibrary.org/b/isbn/9780439708180-L.jpg",
+    "title": "Harry Potter",
+    "author": "J.K. Rowling",
+    "description": "On his eleventh birthday, Harry discovers he is a wizard and begins life at Hogwarts, where he makes friends, learns magic, and uncovers the truth about his past.",
+    "moral": "Love, friendship, and courage matter more than fame, fear, or power.",
+    "genre": "Fantasy",
+    "price": 893,
+    "rating": 4.9
+  },
+  {
+    "id": 5,
+    "cover": "https://covers.openlibrary.org/b/isbn/9780547928227-L.jpg",
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "description": "Bilbo Baggins leaves his comfortable home on an unexpected journey with a band of dwarves, facing trolls, riddles, dragons, and the adventure of a lifetime.",
+    "moral": "Courage and wisdom can come from unexpected people, and stepping beyond comfort can reveal strengths we did not know we had.",
+    "genre": "Adventure",
+    "price": 595,
+    "rating": 4.8
+  },
+  {
+    "id": 6,
+    "cover": "https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg",
+    "title": "1984",
+    "author": "George Orwell",
+    "description": "In a society ruled by constant surveillance and propaganda, Winston Smith quietly questions the Party's control and searches for truth, freedom, and human connection.",
+    "moral": "Truth, independent thought, and freedom need protection when power is left unchecked.",
+    "genre": "Dystopian",
+    "price": 765,
+    "rating": 4.6
+  },
+  {
+    "id": 7,
+    "cover": "https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg",
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "description": "A practical guide to building good habits and breaking unhelpful ones by making small, consistent changes to your routines and surroundings.",
+    "moral": "Small actions repeated consistently can create lasting change; build helpful systems instead of relying only on motivation.",
+    "genre": "Self-Help",
+    "price": 1450,
+    "rating": 4.9
+  },
+  {
+    "id": 8,
+    "cover": "https://covers.openlibrary.org/b/isbn/9780141439518-L.jpg",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "description": "Elizabeth Bennet navigates family expectations, first impressions, and social pressures as her complicated relationship with the reserved Mr. Darcy unfolds.",
+    "moral": "First impressions can be misleading; humility and honest self-reflection help us understand others more fairly.",
+    "genre": "Classic",
+    "price": 1190,
+    "rating": 4.7
+  },
+  {
+    "id": 9,
+    "cover": "https://covers.openlibrary.org/b/isbn/9780441172719-L.jpg",
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "description": "On the desert planet Arrakis, Paul Atreides is swept into a struggle over power, survival, and the valuable spice that shapes the fate of an empire.",
+    "moral": "Be cautious of unchecked power and charismatic leaders, and remember that people and environments depend on one another.",
+    "genre": "Science",
+    "price": 680,
+    "rating": 4.8
+  },
+  {
+    "id": 10,
+    "cover": "https://covers.openlibrary.org/b/isbn/9781250301697-L.jpg",
+    "title": "The Silent Patient",
+    "author": "Alex Michaelides",
+    "description": "After painter Alicia Berenson is accused of killing her husband and stops speaking, psychotherapist Theo Faber becomes determined to understand her silence.",
+    "moral": "Assumptions can hide deeper truths; listen carefully and examine your own motives before judging others.",
+    "genre": "Fiction",
+    "price": 850,
+    "rating": 4.6
+  },
+  {
+    "id": 11,
+    "cover": "https://covers.openlibrary.org/b/isbn/9780857197689-L.jpg",
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "description": "Through short stories and examples, this book explores how personal experiences and behavior influence the way people save, spend, invest, and think about wealth.",
+    "moral": "Long-term financial well-being depends on patience, thoughtful behavior, and knowing what is enough for you.",
+    "genre": "Self-Help",
+    "price": 1275,
+    "rating": 4.8
+  },
+  {
+    "id": 12,
+    "cover": "https://covers.openlibrary.org/b/isbn/9780439023528-L.jpg",
+    "title": "The Hunger Games",
+    "author": "Suzanne Collins",
+    "description": "Katniss Everdeen volunteers for a televised fight to the death in a divided future, where her choices become a challenge to the powerful Capitol.",
+    "moral": "Compassion and solidarity can challenge oppression; survival should not require giving up our humanity.",
+    "genre": "Dystopian",
+    "price": 1020,
+    "rating": 4.7
+  }
+]
